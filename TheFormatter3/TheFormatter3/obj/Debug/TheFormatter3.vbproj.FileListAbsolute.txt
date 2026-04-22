@@ -1,0 +1,12 @@
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\bin\Debug\TheFormatter3.exe.config
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\bin\Debug\TheFormatter3.exe
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\bin\Debug\TheFormatter3.pdb
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\bin\Debug\TheFormatter3.xml
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.vbproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.Form1.resources
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.Resources.resources
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.vbproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.vbproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.exe
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.xml
+C:\Users\Administrator\source\repos\TheFormatter3\TheFormatter3\obj\Debug\TheFormatter3.pdb
